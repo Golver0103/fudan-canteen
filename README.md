@@ -42,6 +42,4 @@ node test_profile.cjs
 
 修改菜单源文件或 web 目录后，重新构建并一起提交源文件和生成的 `docs/index.html`。直接修改生成的网页会在下一次构建时丢失。
 
-## 发布
 
-在仓库的 Settings → Pages 选择 Deploy from a branch，选择默认分支和 `/docs`。发布前请确认仓库中没有私人文件。
