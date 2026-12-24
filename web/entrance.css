@@ -1,0 +1,31 @@
+[hidden]{display:none!important}
+body{--green:#144c91;--ink:#143960;background:#f5f7fb}
+#gate{min-height:100svh;display:grid;align-content:center;justify-items:center;padding:26px 0;background:radial-gradient(#c7daee 1px,transparent 1.3px) 0 0/19px 19px,#eaf2fc;color:#123b69}
+.pass{width:min(92%,1000px);background:white;border-radius:26px;overflow:hidden;box-shadow:0 20px 42px #123b691c}
+.mast,.quick{display:flex;align-items:center;justify-content:space-between;padding:19px 5%}
+.mast b{font-size:21px;letter-spacing:2px}.mast span,.hello small{font-weight:700;letter-spacing:2px;font-size:12px}
+.sky{background:linear-gradient(120deg,#ebf7ff,#98cdf4);display:flex;align-items:center;position:relative;overflow:hidden}
+.campus{width:55%;align-self:end}.hello{width:45%;padding:4% 0 4% 6%;z-index:1}
+.hello h1{font-size:clamp(38px,5.1vw,66px);line-height:1.16;margin:14px 0 18px;color:#103d78;letter-spacing:2px}
+.hello p{margin:0}.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:30px 5% 24px}
+.routes button{background:#134b91;color:white;border:0;box-shadow:0 4px #0c3164;font-size:18px;letter-spacing:1px;font-weight:bold;padding:17px 9%;justify-content:space-between;border-radius:14px}
+.routes button:after{content:'→';font:24px Arial}.routes button:hover,.solid:hover{background:#0d3874}
+.quick{border-top:1px dashed #bad1e6;margin:0 5%;padding:12px 0;justify-content:center;gap:3%}
+.quick button,.brand{background:transparent;border:0;color:#174678}.quick button{font-size:15px}.motto{letter-spacing:4px;font-size:13px;color:#45678a;margin:24px 0 0}
+button{transition:transform .18s,background .18s,box-shadow .18s}
+@media(hover:hover){button:not(:disabled):hover{transform:translateY(-2px)}}
+button:not(:disabled):active{transform:translateY(2px) scale(.97);box-shadow:none}
+.brand{padding:0}.brand:hover,.actions button:hover,.quick button:hover,.actions .on,.chips button:not(.on):hover{background:#e2efff;color:#124078}
+.hub button{position:relative;justify-content:start;padding-left:60px;background:#e0ebfb;color:#163f79}
+.hub button svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:32px;height:32px}
+.hub button:nth-child(3){background:#dbf1ec;color:#17594e}
+.chips button.on:before{content:'✓'}.chips button.on{border-radius:16px 6px}
+#random,.log{border-radius:18px 7px}.hero{background:#fce6b6}
+@media(max-width:720px){
+.mast span{font-size:9px;letter-spacing:0}.mast b{font-size:16px;letter-spacing:0}
+.sky{display:block}.hello{width:100%;padding:24px 7% 0}.hello h1{font-size:clamp(30px,7vw,40px);margin:6px 0}.hello br{display:none}.hello p{font-size:13px}.campus{display:block;width:85%;margin:0 auto;max-height:240px}
+.routes{padding:18px 4%;gap:7px}.routes button{padding:13px 4px;justify-content:center;gap:2px;font-size:14px;letter-spacing:0}.routes button:after{font-size:14px}
+.quick button{font-size:13px;gap:4px;padding:7px 2px}.quick{gap:5%}.motto{letter-spacing:2px}
+.hub button{justify-items:center;justify-content:center;padding:10px 2px}.hub button svg{position:static;transform:none;width:23px;height:23px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none!important;transform:none!important}}

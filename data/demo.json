@@ -1,0 +1,74 @@
+[
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 1,
+    "id": "0",
+    "name": "番茄牛肉饭",
+    "window": "家常饭",
+    "canteen": "示例食堂",
+    "price": 15
+  },
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 1,
+    "id": "1",
+    "name": "鸡排饭",
+    "window": "家常饭",
+    "canteen": "示例食堂",
+    "price": 12
+  },
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 1,
+    "id": "2",
+    "name": "辣子鸡饭",
+    "window": "家常饭",
+    "canteen": "示例食堂",
+    "price": 14
+  },
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 2,
+    "id": "3",
+    "name": "番茄牛肉面",
+    "window": "面馆",
+    "canteen": "示例食堂",
+    "price": 13
+  },
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 2,
+    "id": "4",
+    "name": "鸡丝面",
+    "window": "面馆",
+    "canteen": "示例食堂",
+    "price": 10
+  },
+  {
+    "category": "主食",
+    "unit": "份",
+    "note": "模拟数据",
+    "alternatives": [],
+    "floor": 3,
+    "id": "5",
+    "name": "蒸饺",
+    "window": "小吃",
+    "canteen": "示例食堂",
+    "price": 8
+  }
+]
